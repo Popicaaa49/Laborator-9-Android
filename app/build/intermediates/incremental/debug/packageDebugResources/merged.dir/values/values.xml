@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <string name="app_name">Lab9 TCP Server</string>
+    <string name="last_message_label">Last message</string>
+    <string name="no_message_yet">No messages yet</string>
+    <string name="server_status_running">Server: running</string>
+    <string name="server_status_stopped">Server: stopped</string>
+    <string name="start_bind">Start (bind)</string>
+    <string name="stop_unbind">Stop (unbind)</string>
+    <style name="Theme.Lab9" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>

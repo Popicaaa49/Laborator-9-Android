@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+id bind
+id lastMessageLabel
+id linearLayout
+id stop_service
+id txtStatus
+id txtmsg
+layout activity_main
+string app_name
+string last_message_label
+string no_message_yet
+string server_status_running
+string server_status_stopped
+string start_bind
+string stop_unbind
+style Theme.Lab9
